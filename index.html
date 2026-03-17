@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultoría Bosco</title>
+    <style>
+        *{margin: 0; box-sizing: border-box;}
+        div#capa-superior{
+            background-color: black;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+        }
+        #Idioma{color: white;}
+    </style>
+</head>
+<body>
+
+    <div id="capa-superior">
+        <label for="idioma" id="Idioma">Idioma</label>
+        <select id="idioma" onchange="cambioIdioma()">
+            <option value="es">Español</option>
+            <option value="en">Inglés</option>
+        </select>
+    </div>
+
+    <h1 id="titulo1">Bienvenid@ a Consultoría Bosco</h1>
+    <h2 id="titulo2">El lugar donde su empresa empieza a crecer</h2>
+    <p id="parrafo">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsam quia illo quis modi beatae, vero eos iste aspernatur. Sapiente laboriosam culpa atque reprehenderit velit et voluptas odio sit ipsam voluptatum.</p>
+
+    <script>
+        function cambioIdioma(){
+            let idioma = document.getElementById("idioma").value;
+
+            if(idioma == "es"){
+                document.getElementById("titulo1").innerHTML = "Bienvenid@ a Consultoría Bosco";
+                document.getElementById("titulo2").innerHTML = "El lugar donde su empresa empieza a crecer";
+                document.getElementById("parrafo").innerHTML = "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsam quia illo quis modi beatae, vero eos iste aspernatur. Sapiente laboriosam culpa atque reprehenderit velit et voluptas odio sit ipsam voluptatum.";
+            }
+
+            if(idioma == "en"){
+                document.getElementById("titulo1").innerHTML = "Welcome to Bosco Consulting";
+                document.getElementById("titulo2").innerHTML = "The place where your company starts to grow";
+                document.getElementById("parrafo").innerHTML = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Our team helps your business grow and optimize its processes efficiently.";
+            }
+        }
+    </script>
+
+</body>
+</html>
